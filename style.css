@@ -1,0 +1,46 @@
+body {
+  background-color: hsl(212, 45%, 89%);
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  max-width: 260px;
+  height: 70vh;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.qr-img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.text-content {
+  text-align: center;
+}
+
+.outfit-heading {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.text-content h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+}
+
+.text-content .subtitle {
+  color: hsl(216, 15%, 48%) font-size: 15px;
+  opacity: 0.5;
+}
